@@ -1,0 +1,7 @@
+C:/Users/Karina/LaboratorMQTT/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/Karina/LaboratorMQTT/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Karina/LaboratorMQTT/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Karina/LaboratorMQTT/build/lib/mqtt/CMakeFiles/libmqtt.dir
+C:/Users/Karina/LaboratorMQTT/build/lib/mqtt/CMakeFiles/RUN_TESTS.dir
+C:/Users/Karina/LaboratorMQTT/build/src/CMakeFiles/appmain.dir
+C:/Users/Karina/LaboratorMQTT/build/src/CMakeFiles/RUN_TESTS.dir

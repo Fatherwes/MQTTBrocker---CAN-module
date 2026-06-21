@@ -1,0 +1,26 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/Karina/mqtt/paho.mqtt.c/include/**",
+                "C:/Users/Karina/mqtt/paho.mqtt.cpp/include/**",
+                "C:/Users/Karina/LaboratorMQTT/lib/mqtt/include/**",
+                "C:/Users/Karina/LaboratorMQTT/lib/server/include/**",
+                "C:/Users/Karina/vcpkg/packages/libssh2_x64-windows/include/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "windowsSdkVersion": "10.0.26100.0",
+            "compilerPath": "cl.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++20",
+            "intelliSenseMode": "windows-msvc-x64"
+        }
+    ],
+    "version": 4
+}

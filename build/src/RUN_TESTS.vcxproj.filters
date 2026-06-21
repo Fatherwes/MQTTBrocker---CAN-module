@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Karina\LaboratorMQTT\build\CMakeFiles\f891a8d11d42e0884efc8cd08c16e4a4\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9B9F25F0-F9E9-3E3F-B8D1-D3D70D6BC8EE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

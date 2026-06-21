@@ -1,0 +1,15 @@
+Дисциплина: программирование IIoT - систем.
+Выполнил работу: студент второго курса магистратуры, группы РТмо2-64 Кипкеев И.И.
+Проверил работу:
+
+Описание работы:
+    Проект сочетает в себе гибрид embedded и becend software. В роли embedded выступает
+    плата управления на базе микроконтроллера(stm32, wch32, esp32) с интерфейсом передачи данных
+    CAN стандартизации CAN2.0A и CAN2.0B. В качестве becend выступает TCP сервер с дополнительной телеметрией.
+    В качестве небольшого frond выступит android приложение с функцией телеметрии и отдачей команды управления.
+
+Description of the work:
+    The project combines a hybrid of embedded and becend software. The embedded part is a
+    microcontroller-based control board (stm32, wch32, esp32) with a CAN data transfer interface
+    standardized by CAN2.0A and CAN2.0B. The becend part is a TCP server with additional telemetry.
+    The small frontend is an android application with telemetry and control commands.
